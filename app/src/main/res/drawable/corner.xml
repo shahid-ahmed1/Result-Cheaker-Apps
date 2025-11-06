@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- পেছনের রঙ (যদি সাদা রাখতে চাও) -->
+    <solid android:color="@android:color/white" />
+
+    <!-- ৪ দিক রাউন্ড করো -->
+    <corners android:radius="16dp" />
+
+    <!-- বর্ডার দাও -->
+    <stroke
+        android:width="2dp"
+        android:color="@android:color/darker_gray" />
+</shape>

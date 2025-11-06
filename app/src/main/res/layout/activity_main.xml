@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:layout_margin="20dp"
+    android:orientation="vertical">
+
+<EditText
+    android:id="@+id/userRoll"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Enter Your Roll"
+    android:background="@drawable/corner"
+    android:padding="10dp"
+    android:gravity="center"
+    android:textStyle="bold"
+    android:textSize="25sp"
+    ></EditText>
+
+    <Button
+        android:layout_marginTop="20dp"
+        android:id="@+id/viewResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:text="View Result" />
+
+    <TextView
+        android:id="@+id/tvDisplyResult"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="20sp"></TextView>
+    <TextView
+        android:id="@+id/tvDisplyResult2"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="20sp"></TextView>
+
+</LinearLayout>
